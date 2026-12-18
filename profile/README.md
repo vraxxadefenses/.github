@@ -1,23 +1,31 @@
 # VRAXXA DEFENSES
 
-**Deterministic, fail-closed runtime containment perimeters for autonomous AI agents.**  
-*A [Mathias-Saeder Group](https://mathiassaeder.com) division.*
+**Deterministic runtime containment for autonomous agents. Detect only is dead.**
 
 ---
 
-### Core Architecture
+## The Failure Mode
 
-Vraxxa Defenses engineers inline runtime security infrastructure designed to isolate, govern, and verify autonomous agent execution in production environments.
+The industry is building autonomous systems on top of passive security assumptions.
 
-* **Fail-Closed Containment:** Default-deny execution boundaries that intercept unauthorized tool calls, privilege escalations, and unverified state mutations before side effects occur.
-* **Deterministic Policy Enforcement:** Sub-millisecond, rule-bound perimeter validation operating independently of probabilistic model self-regulation.
-* **Verifiable Execution Telemetry:** Structured, auditable perimeter logs built for institutional governance and incident forensics.
+- **Prompt guardrails** do not survive contact with untrusted data or novel injection.
+- **LLM-as-a-judge** introduces non-deterministic failure at machine speed.
+- **Human-in-the-loop approvals** collapse into rubber stamps under operational load.
+- **Detection and logging** only tell you what burned down after the fact.
 
----
+Visibility is not containment.
 
-### Official Channels
+## The Architecture
 
-* **Platform & Documentation:** [vraxxadefenses.com](https://vraxxadefenses.com)
-* **Corporate Holding:** [mathiassaeder.com](https://mathiassaeder.com)
-* **Security Bulletins & Updates:** [@vraxxadefenses](https://x.com/vraxxadefenses)
-* **Institutional & Security Contact:** `contact@vraxxadefenses.com`
+**VRAXXA DEFENSES** enforces deterministic, fail-closed execution boundaries at runtime—before an untrusted tool call, credential access, or state-changing action ever executes.
+
+- **Fail-closed by default:** Unverified or out-of-bounds actions halt at the boundary.
+- **Runtime-level enforcement:** Security does not depend on the model behaving well.
+- **No ambient trust:** Permissions and execution paths are constrained deterministically, not by suggestion.
+
+## Contact
+
+For technical inquiries or runtime threat-model reviews:
+
+- **Website:** [vraxxadefenses.com](https://vraxxadefenses.com)
+- **X:** [@vraxxadefenses](https://x.com/vraxxadefenses)
