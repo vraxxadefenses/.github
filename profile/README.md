@@ -34,7 +34,7 @@ To preserve boundary integrity and proprietary enforcement logic, the core **Det
 All architecture reviews, threat-model inquiries, and 14-day offline VPC evaluation requests are handled exclusively via asynchronous written protocol:
 
 - **Web:** [vraxxadefenses.com](https://vraxxadefenses.com)
-- **Institutional Inquiries:** `contact@mathiassaeder.com`
+- **Institutional Inquiries:** `contact@vraxxadefenses.com`
 
 ---
 
